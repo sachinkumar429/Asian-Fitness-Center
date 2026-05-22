@@ -8,7 +8,7 @@ export default function FloatingWhatsApp() {
       initial={{ scale: 0 }}
       animate={{ scale: 1 }}
       transition={{ delay: 1, type: "spring", stiffness: 200, damping: 20 }}
-      href="https://wa.me/918420926009"
+      href="https://wa.me/918420926009?text=Hi%20Asian%20Fitness%20Center!%20I%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20the%20membership%20plans."
       target="_blank"
       rel="noreferrer"
       className="fixed bottom-6 right-6 md:bottom-10 md:right-10 z-50 bg-[#25D366] hover:bg-[#1ebd5a] text-white p-4 rounded-full shadow-[0_0_20px_rgba(37,211,102,0.5)] transition-all hover:scale-110 flex items-center justify-center group"
